@@ -58,6 +58,10 @@
     lib.mkIf cfg.enable {
       assertions = [
         {
+          assertion = !(config.yensid.scheduler.enable or false);
+          message = "yensid.proxy.enable and yensid.scheduler.enable cannot both own SSH port 22 on the same host.";
+        }
+        {
           assertion = cfg.loadBalancing.luaFile == null || cfg.loadBalancing.strategy == "custom";
           message = "loadBalancing.luaFile requires strategy custom";
         }

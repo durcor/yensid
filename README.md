@@ -101,8 +101,8 @@ for some examples.
 
 ## Client
 
-On your client, remove all build machines and replace them with the single
-ssh proxy:
+When using the HAProxy proxy mode, remove all build machines on your client and
+replace them with the single ssh proxy:
 
 ```nix
 buildMachines = [{
@@ -146,6 +146,29 @@ Offending ED25519 key in .../.ssh/known_hosts:306
 This is because there will be multiple servers, with different SSH keys, behind
 the same proxy. You can add multiple lines to your `known_hosts` manually
 to fix this. That said, it's both safer and more pleasant to use certificates.
+
+
+## Scheduler
+
+The scheduler mode is separate from the HAProxy proxy. The proxy is
+connection-aware: each incoming SSH connection is sent to one backend builder.
+The scheduler is derivation-aware within one scheduler host: clients submit a
+local `.drv`, and the scheduler's Nix daemon realizes it while delegating work to
+its configured backend builders.
+
+For v1, clients do not configure the scheduler as a `nix.buildMachines` entry.
+Instead, evaluate a derivation locally, then submit that exact store derivation:
+
+```bash
+$ drv=$(nix-instantiate default.nix)
+$ yensid-build --scheduler <scheduler-hostname> --identity <your-key> --out-link result "$drv"
+```
+
+`yensid-build` copies the derivation closure to the scheduler using
+`builder-ssh`, submits the `.drv` to `yensid-submit`, then copies the realized
+output closure back. V1 accepts only local `/nix/store/*.drv` paths; flake
+installables and arbitrary source paths should be instantiated before calling
+the CLI.
 
 
 ## Proxy

@@ -20,7 +20,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -39,7 +39,7 @@ string *(read only)*
 ` "/etc/ssh/ssh_host_ed25519_key-cert.pub" `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -55,7 +55,7 @@ The domain or IP address of the CA\.
 string
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -71,7 +71,7 @@ The public key of the CA server
 absolute path
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -92,7 +92,7 @@ list of absolute path
 ` [ ] `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -108,7 +108,7 @@ The name used for this builder in the SSH module\.
 string
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -124,7 +124,7 @@ Path of the client key to use to SSH into the CA\.
 string
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/builder.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/builder.nix)
 
 
 
@@ -150,7 +150,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca.nix)
 
 
 
@@ -166,7 +166,7 @@ The list of builders\.
 attribute set of (submodule)
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca.nix)
 
 
 
@@ -182,7 +182,7 @@ Path to the builder’s public SSH key\.
 absolute path
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/ca.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/ca.nix)
 
 
 
@@ -208,7 +208,7 @@ boolean
 ` true `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
 
 
 
@@ -224,7 +224,7 @@ An attrset of builders\.
 attribute set of (submodule)
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
 
 
 
@@ -240,7 +240,7 @@ IP address of builder
 string
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
 
 
 
@@ -261,7 +261,7 @@ The port to use when connecting to the builder\.
 ` 22 `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
 
 
 
@@ -295,7 +295,7 @@ pkgs.writeText "test.lua" ''
 ```
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
 
 
 
@@ -316,6 +316,274 @@ string matching the pattern leastconn or string matching the pattern roundrobin 
 ` "leastconn" `
 
 *Declared by:*
- - [/nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy\.nix](file:///nix/store/3x1p74n23zb7amcw529f3ak7drw529iz-source/modules/proxy.nix)
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/proxy.nix)
+
+
+
+## yensid\.scheduler\.enable
+
+
+
+Whether to enable derivation-aware Nix build scheduling\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+` false `
+
+
+
+*Example:*
+` true `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders
+
+
+
+Backend builders that the scheduler’s Nix daemon may delegate builds to\.
+
+
+
+*Type:*
+attribute set of (submodule)
+
+
+
+*Default:*
+` { } `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.hostName
+
+
+
+Hostname of the backend builder\.
+
+
+
+*Type:*
+string
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.mandatoryFeatures
+
+
+
+Features mandatory for this backend builder\.
+
+
+
+*Type:*
+list of string
+
+
+
+*Default:*
+` [ ] `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.maxJobs
+
+
+
+Number of concurrent jobs this backend builder supports\.
+
+
+
+*Type:*
+signed integer
+
+
+
+*Default:*
+` 1 `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.speedFactor
+
+
+
+Relative speed of this backend builder\.
+
+
+
+*Type:*
+signed integer
+
+
+
+*Default:*
+` 1 `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.sshKey
+
+
+
+Path to the private SSH key the scheduler uses for this backend builder\.
+
+
+
+*Type:*
+null or string
+
+
+
+*Default:*
+` null `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.sshUser
+
+
+
+SSH user to use when connecting to the backend builder\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+` "builder-ssh" `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.supportedFeatures
+
+
+
+Features supported by this backend builder\.
+
+
+
+*Type:*
+list of string
+
+
+
+*Default:*
+` [ ] `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.builders\.\<name>\.systems
+
+
+
+System types the backend builder can execute derivations on\.
+
+
+
+*Type:*
+list of string
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.clientAuthorizedKeyFiles
+
+
+
+A list of authorized public SSH key files that should be allowed to copy store paths to this scheduler and submit derivations for realization\.
+
+
+
+*Type:*
+list of absolute path
+
+
+
+*Default:*
+` [ ] `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.copyUser
+
+
+
+SSH user used by clients for Nix store copies to and from this scheduler\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+` "builder-ssh" `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
+
+
+
+## yensid\.scheduler\.submitUser
+
+
+
+SSH user used by clients to submit already-copied derivations for realization on this scheduler\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+` "yensid-submit" `
+
+*Declared by:*
+ - [/nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler\.nix](file:///nix/store/n3xp360fc6irz7sawyz749sk6lq3vqbg-source/modules/scheduler.nix)
 
 

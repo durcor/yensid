@@ -18,7 +18,15 @@
       lib = nixpkgs.lib;
     in
     {
-      checks.x86_64-linux.mainTest = import ./tests/load-balancing.nix { inherit pkgs lib; };
+      checks.x86_64-linux = {
+        mainTest = import ./tests/load-balancing.nix { inherit pkgs lib; };
+        schedulerTest = import ./tests/scheduler.nix { inherit pkgs lib; };
+      };
+      packages.x86_64-linux = {
+        yensid-build = pkgs.callPackage ./packages/yensid-build.nix { };
+        yensid-scheduler-realise = pkgs.callPackage ./packages/yensid-scheduler-realise.nix { };
+        default = self.packages.x86_64-linux.yensid-build;
+      };
       devShells.x86_64-linux.default = pkgs.mkShell {
         buildInputs = [
           agenix.packages.x86_64-linux.default
@@ -30,6 +38,7 @@
         builder = ./modules/builder.nix;
         ca = ./modules/ca.nix;
         proxy = ./modules/proxy.nix;
+        scheduler = ./modules/scheduler.nix;
       };
 
       nixosConfigurations =
@@ -65,34 +74,35 @@
             deployment = ./deployment/proxy-ca.nix;
           };
 
-    apps.x86_64-linux = {
-      deployProxyViaGarnix = {
-        type = "app";
-        program = lib.getExe (pkgs.writeShellApplication {
-          name = "deploy-proxy-via-garnix";
-          text = ./deployment/deploy.sh;
-          runtimeInputs = [
-            pkgs.coreutils
-            pkgs.gnused
-            agenix.packages.x86_64-linux.default
-          ];
-        });
-      };
-      optionDocs =
-        let
-          modules = import (pkgs.path + "/nixos/lib/eval-config.nix") {
-            system = "x86_64-linux";
-            modules = [
+      apps.x86_64-linux = {
+        deployProxyViaGarnix = {
+          type = "app";
+          program = lib.getExe (pkgs.writeShellApplication {
+            name = "deploy-proxy-via-garnix";
+            text = ./deployment/deploy.sh;
+            runtimeInputs = [
+              pkgs.coreutils
+              pkgs.gnused
+              agenix.packages.x86_64-linux.default
+            ];
+          });
+        };
+        optionDocs =
+          let
+            modules = import (pkgs.path + "/nixos/lib/eval-config.nix") {
+              system = "x86_64-linux";
+              modules = [
                 ./modules/ca.nix
                 ./modules/proxy.nix
                 ./modules/builder.nix
-            ];
-          };
-          cleanedModules = lib.filterAttrs (n: v: n == "yensid") modules.options;
-          docs = pkgs.nixosOptionsDoc {
-            options = cleanedModules;
-        };
-        in
+                ./modules/scheduler.nix
+              ];
+            };
+            cleanedModules = lib.filterAttrs (n: v: n == "yensid") modules.options;
+            docs = pkgs.nixosOptionsDoc {
+              options = cleanedModules;
+            };
+          in
           { type = "app";
             program = lib.getExe (pkgs.writeShellApplication {
               name = "module-options.md";
@@ -101,6 +111,6 @@
               '';
             });
           };
-        };
+      };
     };
 }

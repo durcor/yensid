@@ -55,6 +55,11 @@
         extraGroups = [ "wheel" ];
       };
 
+      nix.settings.trusted-users = [
+        "root"
+        "builder-ssh"
+      ];
+
       systemd.services.renewCASignature = {
         description = "Renew SSH key signature from CA";
         after = [ "network.target" ];
